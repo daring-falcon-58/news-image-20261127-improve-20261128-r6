@@ -1,0 +1,13 @@
+__pycache__/
+out/
+out1/
+out2/
+*.pyc
+kit/
+kit.tar.gz
+blind/
+SUBMIT-READY.md
+STRATEGY.md
+HEARTBEAT.md
+muse-usage.jsonl
+prompt-builder-r6.txt
